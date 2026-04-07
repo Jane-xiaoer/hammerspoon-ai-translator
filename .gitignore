@@ -1,0 +1,4 @@
+# Never commit personal config with API keys
+config.local.lua
+.env
+*.key
