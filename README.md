@@ -65,3 +65,22 @@ config.hotkey_paste     = {{"alt"}, "w"}
 ## License
 
 MIT
+
+---
+
+## 📱 关注作者 / Follow Me
+
+如果这个仓库对你有帮助，欢迎关注我。后面我会持续更新更多 AI Skill、桌面自动化、翻译工作流和效率工具。
+
+If this repo helped you, follow me for more AI skills, desktop automation, translation workflows, and productivity tools.
+
+- X (Twitter): [@xiaoerzhan](https://x.com/xiaoerzhan)
+- 微信公众号 / WeChat Official Account: 扫码关注 / Scan to follow
+
+<p align="center">
+  <img src="./follow-wechat-qrcode.jpg" alt="Jane WeChat Official Account QR code" width="300" />
+</p>
+
+<p align="center"><strong>中文：</strong>欢迎关注我的公众号，一起研究 AI Skill、桌面增强、翻译工作流和自动化实践。</p>
+
+<p align="center"><strong>English:</strong> Follow my WeChat Official Account for more AI skills, desktop automation, translation workflows, and productivity experiments.</p>
